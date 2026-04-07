@@ -1,0 +1,12 @@
+requests
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+plotly
+python-dotenv
+tqdm
+jupyter
+ipykernel
+openpyxl
